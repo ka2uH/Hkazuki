@@ -12,7 +12,7 @@
 6. **Commit changes** を押します。
 7. **Settings → Pages** で Source を **Deploy from a branch**、Branch を **main / (root)** にして Save します。
 
-公開URLは `https://ka2uH.github.io/style_ka2u/` です。
+公開URLは `https://ka2uh.github.io/Hkazuki/` です。
 リポジトリ名を `ka2uH.github.io` に変えたら、`_config.yml` の `baseurl` を `""` にしてください。
 
 ## 書き換える場所
@@ -39,6 +39,6 @@ Put the contents of this folder at the **root** of your GitHub repository.
 3. Before committing, check that file names start with `_config.yml`, `index.html` and so on, with no `my-site/` or `site/` prefix.
 4. Commit, then go to **Settings → Pages** and choose **Deploy from a branch**, **main / (root)**.
 
-The site will be at `https://ka2uH.github.io/style_ka2u/`. If you rename the repository to `ka2uH.github.io`, set `baseurl` to `""` in `_config.yml`.
+The site will be at `https://ka2uh.github.io/Hkazuki/`. If you rename the repository to `ka2uH.github.io`, set `baseurl` to `""` in `_config.yml`.
 
 To add a post, copy `_templates/log-template.md` into `_posts/`, rename it `YYYY-MM-DD-title.md`, and edit it.

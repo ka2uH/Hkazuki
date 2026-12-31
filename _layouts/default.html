@@ -7,7 +7,7 @@
 (function () {
   try {
     var l = localStorage.getItem('lang');
-    if (l !== 'ja' && l !== 'en' {
+    if (l !== 'ja' && l !== 'en') {
       l = (navigator.language || '').toLowerCase().indexOf('ja') === 0 ? 'ja' : 'en';
     }
     document.documentElement.setAttribute('data-lang', l);

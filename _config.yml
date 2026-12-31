@@ -11,12 +11,10 @@ brand_en: "Learning Log"
 github_username: ka2uH
 
 # --- 公開URL / Public URL ---
-# 現在のリポジトリ名 style_ka2u で公開する設定です。
-# リポジトリ名を ka2uH.github.io に変えた場合は、baseurl を "" にしてください。
-# This is set for the repository "style_ka2u".
-# If you rename the repository to ka2uH.github.io, set baseurl to "".
-url: "https://ka2uH.github.io"
-baseurl: "/style_ka2u"
+# Hkazuki のプロジェクトサイト。リポジトリ名の大文字・小文字も合わせます。
+# Match the exact case of the GitHub Pages project path.
+url: "https://ka2uh.github.io"
+baseurl: "/Hkazuki"
 
 # --- ビルド設定 / Build ---
 markdown: kramdown
